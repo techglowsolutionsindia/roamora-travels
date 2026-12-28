@@ -49,7 +49,7 @@
     ),
     var(
         --destination-hero-image,
-        url("../../images/destination-details/kashmir-hero.webp")
+        url("../../images/destination-details/kashmir/kashmir-hero.webp")
       )
       center / cover no-repeat;
 
