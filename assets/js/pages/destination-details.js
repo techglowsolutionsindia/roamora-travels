@@ -174,7 +174,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       if (data.heroImage) {
         hero.style.setProperty(
           "--destination-hero-image",
-          `url("/${data.heroImage}")`,
+         `url("${new URL(data.heroImage, document.baseURI).href}")`,
         );
       }
 
