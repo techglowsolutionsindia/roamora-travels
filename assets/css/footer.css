@@ -749,3 +749,77 @@
 /* ==================================================
     FOOTER ENDED
 ================================================== */
+
+/* ==================================================
+   CALL NOW FLOATING BUTTON STARTED
+================================================== */
+
+.call-now-float {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 60px;
+  height: 60px;
+
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+
+  background-color: #087f8c;
+  color: #ffffff;
+
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.call-now-float svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+.call-now-float:hover {
+  background-color: #066a75;
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.25);
+}
+
+.call-now-float:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .call-now-float {
+    right: 16px;
+    bottom: 16px;
+    width: 54px;
+    height: 54px;
+  }
+
+  .call-now-float svg {
+    width: 27px;
+    height: 27px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .call-now-float {
+    transition: none;
+  }
+}
+
+/* ==================================================
+   CALL NOW FLOATING BUTTON ENDED
+================================================== */

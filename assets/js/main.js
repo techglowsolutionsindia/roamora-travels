@@ -381,3 +381,36 @@ document.addEventListener("DOMContentLoaded", () => {
 /* ==================================================
    ROAMORA HEADER SEARCH ENDED
 ================================================== */
+
+/* ==================================================
+   CALL NOW FLOATING BUTTON STARTED
+================================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+  const callButton = document.createElement("a");
+
+  callButton.className = "call-now-float";
+  callButton.href = "tel:+919876543210";
+  callButton.setAttribute("aria-label", "Call Roamora Travels");
+  callButton.setAttribute("title", "Call Now");
+
+  callButton.innerHTML = `
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path
+        fill="currentColor"
+        d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.56 3.58.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.19 2.46.56 3.58a1 1 0 0 1-.25 1.01l-2.19 2.2Z"
+      />
+    </svg>
+  `;
+
+  document.body.appendChild(callButton);
+});
+
+/* ==================================================
+   CALL NOW FLOATING BUTTON ENDED
+================================================== */
